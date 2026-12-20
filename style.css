@@ -101,6 +101,12 @@ main>a
     font-weight: 600;
 }
 
+main>a:hover
+{
+    background-color: var(--Green);
+    color: black;
+}
+
 @media (max-width: 375px)
 {
     main
